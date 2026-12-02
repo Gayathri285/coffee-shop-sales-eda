@@ -1,15 +1,17 @@
-# Coffee Shop Sales – Exploratory Data Analysis
-<p align="center">
-  <img src="images/coffee-shop-thumbnail.png" width="800">
-</p> 
+# Coffee Shop Sales Analysis — Exploratory Data Analysis (EDA)
 
-# ☕ Coffee Shop Sales Analysis — Exploratory Data Analysis (EDA)
 
 ## 📌 Project Overview
 
 This project performs Exploratory Data Analysis (EDA) on a real-world coffee shop sales dataset to understand customer purchasing behaviour, identify peak sales periods, and analyze revenue patterns.
 
 The analysis explores 3,547 transaction records to uncover meaningful business insights that can help a coffee shop make better decisions about staffing, inventory management, and sales strategies.
+
+<p align="center">
+  <img src="images/coffee-shop-thumbnail.png" width="800">
+</p> 
+
+
 
 ## 🎯 Business Problem
 
@@ -80,10 +82,6 @@ Based on the observed patterns:
 - **Weekly Planning:** Consider weekday-specific staffing and inventory planning based on transaction activity.
 
 *These are suggestions based on the observed analysis, not tested business outcomes.*
-
-## 🖼️ Project Preview
-
-![Coffee Shop Sales EDA Project](images/coffee-shop-thumbnail.png)
 
 ## 📁 Project Structure
 
